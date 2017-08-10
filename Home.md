@@ -15,7 +15,7 @@ Mage Skills:
 - Fireball
 - Shockwave
 - Shield
-- Water Storm
+- Water Circle
 - Ground Boom
 
 Rouge Skills.
