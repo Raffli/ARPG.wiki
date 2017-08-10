@@ -23,4 +23,4 @@ Rouge Skills.
 - Double Strike
 - Sweeping Lotus
 - Stealth (No aggro & more Crit)
-- Concentration (More dex)
+- Poisoned Daggers
