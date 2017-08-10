@@ -19,5 +19,8 @@ Mage Skills:
 - Ground Boom
 
 Rouge Skills.
-- 
--
+- Single Strike
+- Double Strike
+- Sweeping Lotus
+- Stealth (No aggro & more Crit)
+- Concentration (More dex)
