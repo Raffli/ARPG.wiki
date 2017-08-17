@@ -1,0 +1,1 @@
+Diese Skills stehen den verschiedenen Klassen zur Verfügung.
