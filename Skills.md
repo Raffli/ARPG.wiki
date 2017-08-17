@@ -1,6 +1,8 @@
 Diese Skills stehen den verschiedenen Klassen zur Verfügung.
 
-Player Skills: -Take Manapotion -Take Healthpotion
+Player Skills: 
+* Take Manapotion 
+* Take Healthpotion
 
 Warrior Skills:
 
