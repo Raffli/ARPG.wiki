@@ -1,13 +1,17 @@
-These stats are available in the game:
+**Base Stats**
 
 * Vitality
 * Dexterity
 * Strength
 * Intelligence
 
+**Accumulated Stats**
+
 * Damage
 * Toughness
 * Recovery
+
+**Detailed Stats**
 
 * Life
 * Life per second
@@ -20,5 +24,5 @@ These stats are available in the game:
 * Attack Speed
 * Critical Chance
 * Cooldown Reduction
-Movement Speed
+* Movement Speed
 
