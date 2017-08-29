@@ -5,6 +5,8 @@
 * Strength
 * Intelligence
 
+**AdvancedStats**
+
 * Damage
 * Life
 * Life per second
