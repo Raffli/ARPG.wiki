@@ -5,7 +5,7 @@
 * Strength
 * Intelligence
 
-**AdvancedStats**
+**Advanced Stats**
 
 * Damage
 * Life
